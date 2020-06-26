@@ -2,9 +2,10 @@
 
 Our installation guides are split into per-OS guides which will give you step-by-step instructions on how to get your development environment set up. Aimed at beginners.
 
-* **[Linux Setup](https://github.com/codecombat/codecombat/wiki/Dev-Setup:-Linux)**
-* **[Windows Setup](https://github.com/codecombat/codecombat/wiki/Dev-Setup:-Windows)**
 * **[Mac Setup](https://github.com/codecombat/codecombat/wiki/Dev-Setup:-Mac)**
+* **[Windows Setup (uses WSL)](https://github.com/codecombat/codecombat/wiki/Dev-Setup:-Windows)**
+* **[Linux Setup](https://github.com/codecombat/codecombat/wiki/Dev-Setup:-Linux)**
+
 
 ### General Setup Instructions
 #### For power users who know what they're doing
@@ -32,7 +33,7 @@ There's a [list of dev setup issues and workarounds here](https://github.com/cod
 
 ### Working in the environment
 
-You don't need any particular IDE to work with CodeCombat. Scott uses WebStorm, Nick uses Emacs, and George uses Sublime Text, so already the most important parts are IDE-agnostic. We need help making it friendly for Linux and Windows, though, since we all develop on Mac.
+You don't need any particular tools or editors to work with CodeCombat. We mostly use [Visual Studio Code](https://code.visualstudio.com/) and [Webstorm](https://www.jetbrains.com/webstorm/) to write our code in. Most of us use Mac, but we are also doing a little on Windows with WSL2, and Linux is used for our servers.
 
 Whichever editor you use, **be sure to disable removing trailing whitespace from files**, at least for jade files. Sometimes (although rarely) these have significant whitespace.
 
