@@ -1,3 +1,13 @@
+## Windows development in 2020 and beyond
+
+In the last few years, Windows has made huge progress with something called "WSL", which stands for Windows Subsystem for Linux. What this means is that you can put Linux inside of Windows, and use it for development. 
+
+Developing CodeCombat directly on Windows (not using WSL) is not recommended. It has a tendency to break, and it is hard to get it working well. Instead, we strongly recommend using WSL to develop your code. 
+
+### Preparing your Windows computer for development with WSL
+
+TBD
+
 ### Tools
 
 You will need to install the following:
