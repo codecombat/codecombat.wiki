@@ -1,4 +1,5 @@
-#Rules
+# Rules
+
 Just like any chat room there are a few ground rules to make the CodeCombat chat room a safe and kind environment.  So here  is a few of those rules:
 
 1. Any form of harassment is prohibited.
