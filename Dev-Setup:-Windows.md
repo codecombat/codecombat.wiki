@@ -6,7 +6,10 @@ Developing CodeCombat directly on Windows (not using WSL) is not recommended. It
 
 ### Preparing your Windows computer for development with WSL
 
-TBD
+Installing WSL only takes a few steps. There is now also WSL2, which is not required, but makes things a lot faster and is highly recommended. 
+
+* [Install WSL (or WSL2)](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+* More details TBD
 
 ### Tools
 
