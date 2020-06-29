@@ -83,4 +83,16 @@ The [Discourse Forum](http://discourse.codecombat.com/) is another useful place 
 Doing [this](https://www.codeschool.com/courses/try-git) quick course should get you up to speed with Git.
 
 ###### What are some larger projects I can do?
+
 [[Here's our big project ideas list|Project Ideas List]], which should give you some ideas about what you can contribute on.
+
+###### How can I run the CodeCombat server?
+
+It is no longer possible to run the CodeCombat server yourself. You can easily set up [Docker](https://github.com/codecombat/codecombat/wiki/Docker-guide) and connect to CodeCombat.com with all levels and content. 
+
+If you do need to run a local server for some reason, for example for students without internet connection, you can contact us at support@codecombat.com with the following details: 
+
+1. What will you be using the server for? 
+1. Have you tried connecting to codecombat.com following the [dev setup](https://github.com/codecombat/codecombat/wiki/Dev-Setup:-General-Information)? 
+1. Are you planning to make code contributions to the server?
+1. What is your budget for running the server?
