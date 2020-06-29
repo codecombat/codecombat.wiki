@@ -1,6 +1,13 @@
-### Installation Guides
+## Recommended Installation: Docker
 
-Our installation guides are split into per-OS guides which will give you step-by-step instructions on how to get your development environment set up. Aimed at beginners.
+We have a Docker image for CodeCombat, and it is easy to get started by using `docker-compose`. We strongly recommend that you use Docker instead of the local installations, because it is easier and faster (unless your internet speed is very slow). 
+
+* [Docker Guide](https://github.com/codecombat/codecombat/wiki/Docker-guide)
+
+
+### Local Installation Guides (advanced)
+
+Our installation guides are split into per-OS guides which will give you step-by-step instructions on how to get your development environment set up. We recommend following the [Docker Guide](https://github.com/codecombat/codecombat/wiki/Docker-guide), but you can run CodeCombat locally on your machine if you prefer that. 
 
 * **[Mac Setup](https://github.com/codecombat/codecombat/wiki/Dev-Setup:-Mac)**
 * **[Windows Setup (uses WSL)](https://github.com/codecombat/codecombat/wiki/Dev-Setup:-Windows)**
