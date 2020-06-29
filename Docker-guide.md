@@ -15,7 +15,7 @@ Optionally, you could directly download the [Docker image](https://hub.docker.co
 1. [Install Docker](https://docs.docker.com/engine/install/)
 1. Clone (download) the CodeCombat github [repository](https://github.com/codecombat/codecombat)
 1. In your terminal, go inside of the downloaded CodeCombat repository. It has lots of files and folders. You should see a "docker-compose.yml" file there, and that's the most important.
-1. Run the command `docker-compose up` right there in the terminal. It will do everything you need, and you'll see some text like this when it's done: 
+1. Run the command `docker-compose up` right there in the terminal. It will do everything you need, and you'll see some text like this (but probably without the fancy colors!) when it's done: 
 
 ![Docker example output](https://s3.amazonaws.com/files.codecombat.com/wiki-images/docker-example-output.png)
 
