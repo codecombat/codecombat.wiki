@@ -23,7 +23,7 @@ CodeCombat lets players participate in the project at every level. If CodeCombat
 
 ### A Startup
 
-CodeCombat is also a for-profit technology company, founded in 2013 by [three comrades-in-code](http://codecombat.com/about) with seed funding from [Y Combinator](http://ycombinator.com/). "Why is a for-profit startup open-sourcing all of their code, art, and music?", you may ask. Because it's the right thing to do, software should be free, the community is important, and because we don't think keeping our source closed would be a competitive advantage. We hope to keep CodeCombat free to play and make money by helping our players find jobs, since that will align our players' interests with our own interests as a business. It's not a proven revenue model yet, though.
+CodeCombat is also a for-profit technology company, founded in 2013 by [three comrades-in-code](http://codecombat.com/about) with seed funding from [Y Combinator](http://ycombinator.com/). "Why is a for-profit startup open-sourcing all of their code, art, and music?", you may ask. Because it's the right thing to do, software should be free, the community is important, and because we don't think keeping our source closed would be a competitive advantage.
 
 ### The Best Way To Learn Programming
 
