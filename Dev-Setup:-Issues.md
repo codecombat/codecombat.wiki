@@ -13,7 +13,7 @@ bower install
 npm install
 ```
 Or, if you have an `ENOENT` error, you can try running this:
-`npm install bower`
+`npm install bower`.
 The ENOENT error is generally about the public directory not being built. Most of the time it is just missing `bower` package.
 
 ### Bower
