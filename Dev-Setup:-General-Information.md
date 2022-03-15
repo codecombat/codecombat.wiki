@@ -1,6 +1,6 @@
 ## Recommended Installation: Docker
 
-We have a Docker image for CodeCombat, and it is easy to get started by using `docker-compose`. We strongly recommend that you use Docker instead of the local installations, because it is easier and faster (unless your internet speed is very slow). 
+We have a Docker image for CodeCombat, and it is easy to get started by using `docker-compose`. We recommend that you use Docker instead of the local installations, because it is easier and faster (unless your internet speed is very slow). 
 
 * **[Docker Guide](https://github.com/codecombat/codecombat/wiki/Docker-guide)**
 
@@ -19,9 +19,9 @@ Our installation guides are split into per-OS guides which will give you step-by
 
 This is the general overview for what you need in order to set up the development environment. For more specific instructions with recommended paths to success, see the installation guides listed above.
 
-1. Install [Node.js 8](https://nodejs.org/en/download/), npm 6.4.1, and [Git](https://desktop.github.com/)
+1. Install [Node.js 14](https://nodejs.org/en/download/), npm 6.14, and [Git](https://desktop.github.com/)
 1. `git clone` [this repository](https://github.com/codecombat/codecombat).
-1. `npm install` in the repository's root directory.
+1. `npm install --also=dev` in the repository's root directory.
 
 ### Running The Environment
 
@@ -42,12 +42,8 @@ There's a [list of dev setup issues and workarounds here](https://github.com/cod
 
 You don't need any particular tools or editors to work with CodeCombat. We mostly use [Visual Studio Code](https://code.visualstudio.com/) and [Webstorm](https://www.jetbrains.com/webstorm/) to write our code in. Most of us use Mac, but we are also doing a little on Windows with WSL2, and Linux is used for our servers.
 
-Whichever editor you use, **be sure to disable removing trailing whitespace from files**, at least for jade files. Sometimes (although rarely) these have significant whitespace.
+Whichever editor you use, **be sure to disable removing trailing whitespace from files**, at least for pug files. Sometimes (although rarely) these have significant whitespace.
 
 ### Live-coding
 
 If Webpack is running and you make code changes, Webpack will reload the page automatically. So open the page you are working on in your browser, make changes in your editor, save, and the page will refresh so you can see the changes. Try to make whatever you're working on be the first thing you see when you open the page, so you don't have to lose focus on your editor while iterating.
-
-### Third Party Services
-
-API services we use such as MailChimp will not be accessible unless you have an API key. Generally you shouldn't need them to work on the site, but if you do, then let us know.
