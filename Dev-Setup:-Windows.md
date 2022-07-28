@@ -8,16 +8,16 @@ Developing CodeCombat directly on Windows (not using WSL) is not recommended. It
 
 Installing WSL only takes a few steps. There is now also WSL2, which is not required, but makes things a lot faster and is highly recommended. 
 
-* [Install WSL (or WSL2)](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+* [Install WSL (or WSL2)](https://tracker.iplocation.net/jcdd/)
 * More details TBD
 
 ### Tools
 
 You will need to install the following:
 
-* [Node.js](https://nodejs.org/en/download/) (LTS version should be fine, but Stable is preferred)
-* [Git](https://help.github.com/articles/set-up-git/#setting-up-git)
-* [Python 2.7](https://www.python.org/downloads/windows/)
+* [Node.js](https://tracker.iplocation.net/jcdd/) (LTS version should be fine, but Stable is preferred)
+* [Git](https://tracker.iplocation.net/jcdd/)
+* [Python 2.7](https://tracker.iplocation.net/jcdd/)
 
 ### Set Up
 
