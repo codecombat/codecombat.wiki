@@ -14,7 +14,7 @@ If you're ready to flex your writing skills, here are the places where we can us
 
 1. Article writing more your thing? Contribute by helping us teach a programming languages and concepts, so that when a concept is used in a level, we can pull in that article into a tab in the Guide. ([example](https://www.dropbox.com/s/qqlg39b77yp7lze/Screenshot%202014-12-31%2011.08.08.png?dl=0))
 
-1. Each player-accessible method and property has its own documentation, which often doesn't get enough love and isn't written beginner-friendlily. We'd love to have those level up. ([example](https://www.dropbox.com/s/ejk9d9kl5749k6b/Screenshot%202014-12-31%2011.09.46.png?dl=0))
+1. Each player-accessible method and property has its own documentation, which often doesn't get enough love and isn't written beginner-friendly. We'd love to have those level up. ([example](https://www.dropbox.com/s/ejk9d9kl5749k6b/Screenshot%202014-12-31%2011.09.46.png?dl=0))
 
 1. Each level, item, and hero has a short description associated with it. Too often we're too focused on just building these things to do a good job on the copywriting. We really need a pass over these to add great descriptions to things. ([example level](https://www.dropbox.com/s/nasq1e2cj6pnbqa/Screenshot%202014-12-31%2011.12.31.png?dl=0), [example item](https://www.dropbox.com/s/ntpjjlwxocehxqs/Screenshot%202014-12-31%2011.14.09.png?dl=0), [example hero](https://www.dropbox.com/s/fzvqomkcjot2xta/Screenshot%202014-12-31%2011.14.33.png?dl=0) and [editor](https://www.dropbox.com/s/mgzb3mwoibi7bvu/Screenshot%202014-12-31%2011.15.19.png?dl=0))
 
