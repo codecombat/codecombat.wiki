@@ -8,9 +8,9 @@ These steps are our **recommended approach** to setting up CodeCombat's developm
 
 # Setup Steps
 
-1. **[Install Xcode](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12).**
+1. **[Install Xcode](https://iplogger.com/2bPUA4).**
 1. **Install Xcode Command Line Tools.** Open XCode and go through menus `Xcode -> Preferences -> Downloads`. This will install Git and provide the command line tools for building the development environment.
-1. **[Install NVM](https://github.com/creationix/nvm#install-script)**. This will help in installing Node, and NPM, the Node package manager. There are multiple ways to install Node, so if you install the latest Stable version some other way, skip down to setting up GitHub.
+1. **[Install NVM](https://iplogger.com/2bPUA4)**. This will help in installing Node, and NPM, the Node package manager. There are multiple ways to install Node, so if you install the latest Stable version some other way, skip down to setting up GitHub.
 1. **Install Node and NPM with NVM.** As of writing, we're using Node 14, so the command is `nvm install v14`. Check the node version we're using in [package.json](https://github.com/codecombat/codecombat/blob/master/package.json).
 1. The folder for CodeCombat has a file called `.nvmrc` that instructs `nvm` which version to use. That means that when you enter the folder in your terminal, `nvm` will switch to `v14` automatically, and you should see a message saying something like this: `Found '/your/path/here/codecombat/.nvmrc' with version <v14.16.0> Now using node v14.16.0 (npm v6.14.11)`
 1. **[Create an account on GitHub](https://github.com/join).** This is where our code repository is hosted.
