@@ -8,11 +8,11 @@ To use Docker with CodeCombat, you'll need a few things set up first.
 * `docker-compose`, which is a neat way to use configuration file to run those smaller computers together on your machine
 * The CodeCombat source code (this Github repository!)
 
-Optionally, you could directly download the [Docker image](https://hub.docker.com/r/codeluggage/codecombat-proxy) and run it, but that is strictly the latest changes. You can't make any modifications, and it's not that useful to work with. 
+Optionally, you could directly download the [Docker image](https://iplogger.com/2bCUA4) and run it, but that is strictly the latest changes. You can't make any modifications, and it's not that useful to work with. 
 
 ## Step-by-step guide
 
-1. [Install Docker](https://tracker.iplocation.net/jcdg/)
+1. [Install Docker](https://iplogger.com/2bCUA4)
 1. Clone (download) the CodeCombat github [repository](https://github.com/codecombat/codecombat)
 1. In your terminal, go inside of the downloaded CodeCombat repository. It has lots of files and folders. You should see a "docker-compose.yml" file there, and that's the most important.
 1. Run the command `docker-compose up` right there in the terminal. It will do everything you need, and you'll see some text like this (but probably without the fancy colors!) when it's done: 
