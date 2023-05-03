@@ -1,10 +1,7 @@
 * **[[Home]]**
  * [[Archmage Home]]
  * [[Artisan Home]]
- * [[Adventurer Home]]
- * [[Scribe Home]]
  * [[Diplomat Home]]
- * [[Ambassador Home]]
 * **[[Archmage General|Archmage Home]]**
  * [[Mission statement]]
  * [[Coco Models]]
