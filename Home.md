@@ -5,8 +5,6 @@ If this is your **first time hearing** of CodeCombat, we recommend checking out 
 There are several different ways you can contribute, and each of them are described below: 
 
 
-| - [[Archmage Home]] -  **Coders!** | - [[Artisan Home]] -  **Builders!**  | - [[Adventurer Home]]  - **Testers!**
+| - [[Archmage Home]] -  **Coders!** | - [[Artisan Home]] -  **Builders!**  |  **- [[Diplomat Home]] -**  **Translators!**
 | :---------------: | :---------------: | :---------------: 
-| <a href="https://github.com/codecombat/codecombat/wiki/Archmage-Home">![Archmage](http://codecombat.com/images/pages/contribute/tile_archmage.png)</a>                     |  <a href="https://github.com/codecombat/codecombat/wiki/Artisan-Home">![Artisan](http://codecombat.com/images/pages/contribute/tile_artisan.png)                       |  <a href="https://github.com/codecombat/codecombat/wiki/Adventurer-Home">![Adventurer](http://codecombat.com/images/pages/contribute/tile_adventurer.png)                     
-| **- [[Scribe Home]] -** **Scribblers!** |  **- [[Diplomat Home]] -**  **Translators!** |  **- [[Ambassador Home]] -  Supporters!** |
-|  <a href="https://github.com/codecombat/codecombat/wiki/Scribe-Home">![Scribe](http://codecombat.com/images/pages/contribute/tile_scribe.png) |  <a href="https://github.com/codecombat/codecombat/wiki/Diplomat-Home">![Diplomat](http://codecombat.com/images/pages/contribute/tile_diplomat.png) |  <a href="https://github.com/codecombat/codecombat/wiki/Ambassador-Home">![Ambassador](http://codecombat.com/images/pages/contribute/tile_ambassador.png) |
+| <a href="https://github.com/codecombat/codecombat/wiki/Archmage-Home">![Archmage](http://codecombat.com/images/pages/contribute/tile_archmage.png)</a>                     |  <a href="https://github.com/codecombat/codecombat/wiki/Artisan-Home">![Artisan](http://codecombat.com/images/pages/contribute/tile_artisan.png)                       |  <a href="https://github.com/codecombat/codecombat/wiki/Diplomat-Home">![Diplomat](http://codecombat.com/images/pages/contribute/tile_diplomat.png) |            
