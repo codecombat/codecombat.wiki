@@ -19,4 +19,4 @@ The first thing you do when getting out of the error message is by going to the 
 
 #### Other ways
 
-If you can't seem to debug, please feel free to ask for help on slack.codecombat.com or discourse.codecombat.com and we'll help you!
+If you can't seem to debug, please feel free to ask for help on [Slack](https://communityinviter.com/apps/codecombat/join-community) or discourse.codecombat.com and we'll help you!
