@@ -33,5 +33,5 @@ Note, we recommend that you use [CodeCombat Direct](http://direct.codecombat.com
 
 ###### More Resources
 
-* [Public Slack Channel](https://coco-slack-invite.herokuapp.com/)
+* [Public Slack Channel](https://communityinviter.com/apps/codecombat/join-community)
 * [Artisan Forum](http://discourse.codecombat.com/category/artisan)
