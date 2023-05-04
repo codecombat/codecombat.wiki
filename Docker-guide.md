@@ -36,4 +36,4 @@ This means that all of these things will remain on codecombat.com, even if you m
 
 * If `docker-compose up` doesn't work, make sure [Docker compose](https://docs.docker.com/compose/install/) is set up too (it should be part of your Docker install)
 * If you get an error when going to http://localhost:7777 it may be something you've changed in your local folder that is the problem. If you have made changes (type `git status` or `git diff`), see if that could be the reason
-* See if others may be able to help you on https://coco-slack-invite.herokuapp.com/ or https://discourse.codecombat.com/
+* See if others may be able to help you on [Slack](https://communityinviter.com/apps/codecombat/join-community) or https://discourse.codecombat.com/
