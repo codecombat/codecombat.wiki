@@ -1,7 +1,4 @@
-<a href="https://coco-slack-invite.herokuapp.com"><div style="text-align:center"><img src="https://slack.global.ssl.fastly.net/ba3c/img/icons/app-256.png"></div></a>
-
-
-CodeCombat has [a developer chat room on Slack](https://coco-slack-invite.herokuapp.com/) where we hang out when we're awake. Stop by, say hi, and ask a question any time. Although the core devs are asleep during the night (US Pacific time), there are usually a few other players awake.
+CodeCombat has [a developer chat room on Slack](https://communityinviter.com/apps/codecombat/join-community) where we hang out when we're awake. Stop by, say hi, and ask a question any time.
 
 Absolutely no inappropriate messages are allowed in the rooms. If you would like to see the rules please go [here](https://github.com/codecombat/codecombat/wiki/Chat-Room-Rules).
 
