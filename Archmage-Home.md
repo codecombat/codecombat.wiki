@@ -51,6 +51,7 @@ The [Discourse Forum](http://discourse.codecombat.com/) is another useful place 
 * [[Client Models]]
 * [[Views]]
 * [[Events, Subscriptions, Shortcuts]]
+* [Front-end tests](https://github.com/codecombat/codecombat/wiki/Front%E2%80%90end-tests)
 
 ###### Backend Development:
 
