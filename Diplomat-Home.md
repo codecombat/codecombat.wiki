@@ -22,14 +22,14 @@ The website's i18n is done by editing locale files in [app/locale](https://githu
 If you can't figure out how it is done, just follow this simple procedure:
 
 1. Fork the [CodeCombat repository](https://github.com/codecombat/codecombat).
-1. Look at [app/locale/locale.coffee](https://github.com/codecombat/codecombat/blob/master/app/locale/locale.coffee) to find the language code you want to translate into, like ["fr"](https://github.com/codecombat/codecombat/blob/master/app/locale/locale.coffee#L23).
-1. Open the file in app/locale, like ["fr.coffee"](https://github.com/codecombat/codecombat/blob/master/app/locale/fr.coffee).
+1. Look at [app/locale/locale.js](https://github.com/codecombat/codecombat/blob/master/app/locale/locale.js) to find the language code you want to translate into, like ["fr"](https://github.com/codecombat/codecombat/blob/master/app/locale/locale.js#L26).
+1. Open the file in app/locale, like ["fr.js"](https://github.com/codecombat/codecombat/blob/master/app/locale/fr.js).
 1. Click edit, make your changes, and submit a pull request.
 1. If you haven't already, sign the [Contributor License Agreement (CLA)](https://codecombat.com/cla).
 
-##### Editing en.coffee
+##### Editing en.js
 
-There is only one difference that you need to be aware of when editing en.coffee.  If you edit a line, you will have to append it with `# {change}` so that the translation manager realizes that you have made a change and can alert the diplomats so that they can transfer the change to other languages.
+There is only one difference that you need to be aware of when editing en.js.  If you edit a line, you will have to append it with `# {change}` so that the translation manager realizes that you have made a change and can alert the diplomats so that they can transfer the change to other languages.
 
 #### The dynamic content
 
