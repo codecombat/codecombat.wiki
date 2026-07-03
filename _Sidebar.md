@@ -2,6 +2,7 @@
  * [[Archmage Home]]
  * [[Artisan Home]]
  * [[Diplomat Home]]
+ * [[Heroes List]]
 * **[[Archmage General|Archmage Home]]**
  * [[Mission statement]]
  * [[Coco Models]]
@@ -22,9 +23,6 @@
  * [[Artisan How-To Index]]
 * **[[Diplomat General|Diplomat Home]]**
  * [[i18n]]
- * [[i18n Glossary nb]]
- * [[i18n Glossary ru]]
- * [[i18n Glossary es-419]]
 * **[[Dev Setup|Dev Setup: General Information]]**
  * [[Dev Setup: Linux]]
  * [[Dev Setup: Windows]]
