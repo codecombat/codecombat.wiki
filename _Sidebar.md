@@ -3,14 +3,11 @@
  * [[Artisan Home]]
  * [[Diplomat Home]]
 * **[[Game Guides]]**
-* **[[Archmage General|Archmage Home]]**
 * **[[Artisan General|Artisan Home]]**
  * [[Building A Level]]
  * [[Coding Guidelines for Artisans]]
  * [[Editing Thang Components]]
  * [[Keyboard Shortcuts]]
-* **[[Diplomat General|Diplomat Home]]**
- * [[i18n]]
 * **[[Dev Setup|Dev Setup: General Information]]**
  * [[Dev Setup: Linux]]
  * [[Dev Setup: Windows]]
