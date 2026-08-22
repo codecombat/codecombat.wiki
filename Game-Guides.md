@@ -9,7 +9,7 @@ There are three major categories to this Wiki Page:
 * **Archmage:** Guidance on how to contribute to the open source project.
 * **Artisan:** How to start building your own new levels, abilities, and even heroes!
 
-If you have a new game guide you want to introduce, please list them below so other players can easily access them!
+If you have a new game guide you want to introduce, please list them below so other players can easily access them! For guidance on writing Game Guides, please check [[Writing Game Guides]]
 
 **Game Guide Library:**
 * [[Heroes List]]
