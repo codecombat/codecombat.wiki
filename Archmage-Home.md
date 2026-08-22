@@ -1,9 +1,3 @@
-![CodeCombat logo](https://codecombat.dexecure.net/images/pages/base/logo.png)
-
-
-***
-
-
 Hello [Archmages](http://codecombat.com/contribute/archmage)! Welcome to the developer wiki for CodeCombat. These documents are designed to give you everything you need to know, technical and non-technical, to dive into the project. If you see an opportunity to improve the docs, go ahead!
 
 ### Index:
