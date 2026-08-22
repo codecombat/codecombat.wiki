@@ -18,18 +18,12 @@
  * [[Coding Guidelines for Artisans]]
  * [[Editing Thang Components]]
  * [[Keyboard Shortcuts]]
- * [[Debugging]]
- * [[Artisan How-To Index]]
 * **[[Diplomat General|Diplomat Home]]**
  * [[i18n]]
 * **[[Dev Setup|Dev Setup: General Information]]**
  * [[Dev Setup: Linux]]
  * [[Dev Setup: Windows]]
  * [[Dev Setup: Mac|Dev Setup: Mac]]
- * [[Dev Setup: Vagrant]]
- * [[Dev Setup: Issues]]
 * **[[Other|Home]]**
  * [[Educational Standards]]
- * [[Events, subscriptions, shortcuts]]
- * [[Permissions]]
  * [[Project Ideas List]]
