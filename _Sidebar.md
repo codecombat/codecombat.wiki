@@ -4,14 +4,6 @@
  * [[Diplomat Home]]
 * **[[Game Guides]]**
 * **[[Archmage General|Archmage Home]]**
- * [[Mission statement]]
- * [[Coco Models]]
- * [[Coding Guidelines]]
- * [[Cookbook]]
- * [[File system]]
- * [[Technical overview]]
- * [[Testing]]
- * [[Third party software and services]]
 * **[[Artisan General|Artisan Home]]**
  * [[Building A Level]]
  * [[Coding Guidelines for Artisans]]
