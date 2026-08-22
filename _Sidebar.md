@@ -2,6 +2,7 @@
  * [[Archmage Home]]
  * [[Artisan Home]]
  * [[Diplomat Home]]
+* **[[Wiki Guides]]
  * [[Heroes List]]
 * **[[Archmage General|Archmage Home]]**
  * [[Mission statement]]
