@@ -2,9 +2,7 @@
  * [[Archmage Home]]
  * [[Artisan Home]]
  * [[Diplomat Home]]
-* **[[Wiki Guides]]**
- * [[Heroes List]]
- * [[Heroes Guide]]
+* **[[Game Guides]]**
 * **[[Archmage General|Archmage Home]]**
  * [[Mission statement]]
  * [[Coco Models]]
