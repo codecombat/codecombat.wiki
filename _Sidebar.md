@@ -4,6 +4,7 @@
  * [[Diplomat Home]]
 * **[[Wiki Guides]]**
  * [[Heroes List]]
+ * [[Heroes Guide]]
 * **[[Archmage General|Archmage Home]]**
  * [[Mission statement]]
  * [[Coco Models]]
