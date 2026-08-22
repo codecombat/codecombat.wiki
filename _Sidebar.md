@@ -3,7 +3,6 @@
  * [[Artisan Home]]
  * [[Diplomat Home]]
 * **[[Game Guides]]**
-* **[[Artisan General|Artisan Home]]**
  * [[Building A Level]]
  * [[Coding Guidelines for Artisans]]
  * [[Editing Thang Components]]
