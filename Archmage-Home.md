@@ -16,7 +16,7 @@ Hello [Archmages](http://codecombat.com/contribute/archmage)! Welcome to the dev
 
 There are a variety of ways to get hack on CodeCombat related things. We have [a developer chat room on Slack](https://communityinviter.com/apps/codecombat/join-community).  Most people are in US Pacific Time (~GMT-8) but there are usually a few other players awake at other times.
 
-The [Discourse Forum](http://discourse.codecombat.com/) is another useful place to get help.  For more information check out the [main chat page](https://github.com/codecombat/codecombat/wiki/Chat-Room).
+The [Reddit](http://reddit.com/r/codecombat) is another useful place to get help. 
 
 #### Starting Off
 1. Set up the [Developer Environment](https://github.com/codecombat/codecombat/wiki/Dev-Setup:-General-Information).
