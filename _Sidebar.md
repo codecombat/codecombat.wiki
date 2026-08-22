@@ -3,14 +3,7 @@
  * [[Artisan Home]]
  * [[Diplomat Home]]
 * **[[Game Guides]]**
- * [[Building A Level]]
- * [[Coding Guidelines for Artisans]]
- * [[Editing Thang Components]]
- * [[Keyboard Shortcuts]]
 * **[[Dev Setup|Dev Setup: General Information]]**
  * [[Dev Setup: Linux]]
  * [[Dev Setup: Windows]]
  * [[Dev Setup: Mac|Dev Setup: Mac]]
-* **[[Other|Home]]**
- * [[Educational Standards]]
- * [[Project Ideas List]]
