@@ -31,6 +31,5 @@
 * **[[Other|Home]]**
  * [[Educational Standards]]
  * [[Events, subscriptions, shortcuts]]
- * [[Chat Room]]
  * [[Permissions]]
  * [[Project Ideas List]]
