@@ -8,6 +8,7 @@ Note, we recommend that you use [CodeCombat Direct](http://direct.codecombat.com
 
 ###### General
 
+* [[Level Editor Guide]] -> Highly recommend checking first.
 * [[Important Artisan Concepts]]
 * [[Building A Level]]
 * [[Component Authoring Guide]]
